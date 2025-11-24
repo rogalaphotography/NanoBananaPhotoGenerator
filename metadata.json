@@ -1,0 +1,5 @@
+{
+  "name": "NanoBanana Studio",
+  "description": "A powerful AI image generation tool powered by the Gemini NanoBanana model, featuring style selection and custom aspect ratios.",
+  "requestFramePermissions": []
+}
